@@ -1,4 +1,4 @@
-<img width="428" height="252" alt="Screenshot 2026-12-05 224158" src="https://github.com/user-attachments/assets/9ce51625-b8fa-4908-a1db-7e4ef79dbda8" />## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
+## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
 | **Name:** |Souraby P| **Reg. No.:** |26016989 |
 |---|---|---|---|
@@ -65,15 +65,12 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+![Uploading Screenshot 2026-12-05 225733.png…]()
 
-**Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
-
-**Figure 3:** Virtual Lab simulation – load test
+![Uploading Screenshot 2026-12-05 225805.png…]()
 
 ## TABULATION
 
